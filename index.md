@@ -98,7 +98,7 @@ Payment is handled by the Google Play app on your phone, under Google Play’s t
 
 ## What stays yours
 
-A paid pattern is yours forever. The record of the payment is kept in the pattern itself and travels with its copy and with the Android backup. But Google Play does not restore the payment for one pattern: if you delete such a pattern from the trash, or delete the app without keeping a copy of the pattern, it cannot be brought back. So keep copies: in the “Backups” tab tap “Send copies of all patterns”, or turn on the Android backup in your phone. Unlimited patterns are tied to the Google account you bought them with. On a new phone, sign in to the same Google account, open “App settings” and tap “Paid before? Restore purchases”: your unlimited patterns come back without paying again.
+A paid pattern is yours forever. The record of the payment is kept in the pattern itself and travels with its copy and with the Android backup. But Google Play does not restore the payment for one pattern: if you delete such a pattern from the trash, or delete the app without keeping a copy of the pattern, it cannot be brought back. So keep copies: in the “Backups” tab tap “Send copies of all patterns”, or turn on the Android backup on your phone. Unlimited patterns are tied to the Google account you bought them with. On a new phone, sign in to the same Google account, open “App settings” and tap “Paid before? Restore purchases”: your unlimited patterns come back without paying again.
 
 ## Refunds
 
@@ -106,7 +106,7 @@ Refunds for a purchase go through Google Play, under Google Play’s rules. With
 
 ## Your photos and patterns
 
-You choose which photo to open in the app, and you are responsible for having the right to use it. The patterns you make are yours: we claim no rights to them and do not see them. A pattern from your own photo may be printed, given away and sold; a pattern from someone else’s photo — as its author allowed.
+You choose which photo to open in the app, and you are responsible for having the right to use it. The patterns you make are yours: we claim no rights to them and do not see them. A pattern from your own photo may be printed, given away and sold; a pattern from someone else’s photo, only as the photo’s author allows.
 
 ## Accuracy
 
@@ -126,7 +126,7 @@ We are responsible for making sure that what you paid for works as described her
 
 ## Age
 
-The app is meant for people aged 13 and over. A younger child assembles a fuse bead piece together with an adult: the adult prepares the pattern. If you are under 18, buy only with your parents’ consent, under the rules of Google Play and of your Google account.
+The app is meant for people aged 13 and over. A younger child should assemble a fuse bead piece together with an adult: the adult prepares the pattern. If you are under 18, buy only with your parents’ consent, under the rules of Google Play and of your Google account.
 
 ## Law and disputes
 
