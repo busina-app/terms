@@ -1,9 +1,9 @@
 <!-- ru -->
 # Условия использования приложения Busina
 
-Действует с 26 декабря 2026 года.
+Действует с 1 января 2027 года.
 
-Приложение Busina делает схемы для термомозаики из ваших фото и помогает выкладывать по ним бусины с экрана телефона. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Эти условия — договор между вами и нами: как пользоваться приложением и что происходит, когда вы в нём что-то покупаете. Когда вы устанавливаете приложение или покупаете в нём, вы принимаете эти условия. Скачивание и оплата проходят через Google Play по условиям Google Play. Что происходит с вашими данными, рассказано в политике конфиденциальности: https://busina-app.github.io/privacy/
+Приложение Busina делает схемы для термомозаики из ваших фото и помогает выкладывать по ним бусины с экрана. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Эти условия — договор между вами и нами: как пользоваться приложением и что происходит, когда вы в нём что-то покупаете. Когда вы устанавливаете приложение или покупаете в нём, вы принимаете эти условия. Скачивание и оплата проходят через Google Play по условиям Google Play. Что происходит с вашими данными, рассказано в политике конфиденциальности: https://busina-app.github.io/privacy/
 
 ## Кто мы
 
@@ -72,9 +72,9 @@ Busina делает схему из вашего фото по палитре б
 <!-- en -->
 # Busina Terms of Use
 
-Effective December 26, 2026.
+Effective January 1, 2027.
 
-Busina makes fuse bead patterns from your photos and helps you lay out the beads, following the pattern on your phone’s screen. It is published by Maksim Khoroshilov, individual entrepreneur (IE), Armenia. These terms are the agreement between you and us: how you may use the app and what happens when you buy something in it. By installing the app or buying in it, you accept these terms. Downloading and payment go through Google Play, under Google Play’s own terms. What happens to your data is explained in the privacy policy: https://busina-app.github.io/privacy/
+Busina makes fuse bead patterns from your photos and helps you lay out the beads, following the pattern on the screen. It is published by Maksim Khoroshilov, individual entrepreneur (IE), Armenia. These terms are the agreement between you and us: how you may use the app and what happens when you buy something in it. By installing the app or buying in it, you accept these terms. Downloading and payment go through Google Play, under Google Play’s own terms. What happens to your data is explained in the privacy policy: https://busina-app.github.io/privacy/
 
 ## Who we are
 
